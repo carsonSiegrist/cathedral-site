@@ -11,8 +11,6 @@ from inventory import Inventory
 from flask import jsonify
 
 class Game:
-    
-
     #Create game object
     def __init__(self):
         self.turn = 1
